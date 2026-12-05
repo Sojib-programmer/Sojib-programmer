@@ -6,8 +6,8 @@ Founder & CEO @ **MarketSync Global**. I build commerce, identity, and communica
 
 - [DropShop.bd](https://dropshop.bd) — commerce platform for Bangladeshi sellers
 - [KYC.bd](https://kyc.bd) / [Kyify](https://kyify.com) — identity verification
-- [AffiLayer](https://affilayer.com) — affiliate network
-- [InboxNumber](https://inboxnumber.com) — dedicated US numbers for business communication
+
+
 
 ## Stack
 
