@@ -12,7 +12,7 @@ Founder & CEO @ **MarketSync Global**. I build commerce, identity, and communica
 
 ## Stack
 
-TypeScript · React · Node.js · Cloudflare · Supabase · PostgreSQL
+TypeScript · React · Node.js · Cloudflare · Supabase · PostgreSQL · GitHub Actions
 
 ## Links
 
